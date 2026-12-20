@@ -1,17 +1,18 @@
 #pragma once
 #include <iostream>
-#include "Student.h" //defines the Student pointer
+#include "Student.h" //Defines the Student class
 using namespace std;
 
+//Stores a student pointer and a pointer to the next Node.
 class Node {
  public:
-  Node(Student* ); //constructor
-  ~Node(); //destructor
-  Node* getNext();
-  Student* getStudent();
-  void setNext(Node* newnext);
+  Node(Student* ); //Constructor
+  ~Node(); //Destructor
+  Node* getNext(); //Returns a pointer to the next Node
+  Student* getStudent(); //Returns a pointer to the Student stored in the Node
+  void setNext(Node* newnext); //Sets the pointer to the next Node
  private:
-  int value;
+  Student* student;
   Node* next;
 };
   
